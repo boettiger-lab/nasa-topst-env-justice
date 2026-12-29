@@ -37,7 +37,7 @@ website:
           href: https://github.com/orgs/boettiger-lab/packages?repo_name=nasa-topst-env-justice
       - text: Data Catalog
         icon: book
-        href: https://radiantearth.github.io/stac-browser/#/external/raw.githubusercontent.com/schmidtDSE/biodiversity-catalog/main/stac/v1/catalog.json?.language=en
+        href: https://browser.portolan-sdi.org/#/external/s3-west.nrp-nautilus.io/public-data/stac/catalog.json
       - icon: github
         href: https://github.com/boettiger-lab/nasa-topst-env-justice 
   sidebar:
@@ -78,7 +78,7 @@ website:
       - text: "---"
       - text: Data Catalog
         icon: book
-        href: https://radiantearth.github.io/stac-browser/#/external/raw.githubusercontent.com/schmidtDSE/biodiversity-catalog/main/stac/v1/catalog.json?.language=en
+        href: https://browser.portolan-sdi.org/#/external/s3-west.nrp-nautilus.io/public-data/stac/catalog.json
       - icon: github
         href: https://github.com/boettiger-lab/nasa-topst-env-justice 
   page-footer:
