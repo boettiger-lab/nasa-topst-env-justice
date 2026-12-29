@@ -27,7 +27,7 @@ CDFW makes the [ACE GIS Data](https://wildlife.ca.gov/Data/Analysis/Ace) freely 
 The ACE data includes may different layers all using the same hex-based tiles. 
 The layer we pull here draws from their summary rankings on Terrestrial Irreplacability of species biodiversity.
 
-Here I'll use a public mirror on a Berkeley-based server for a more cloud-native access pattern so we don't have to download the whole thing.  We also index this in a simple [stac catalog](https://radiantearth.github.io/stac-browser/#/external/raw.githubusercontent.com/schmidtDSE/biodiversity-catalog/main/stac/v1/collections/cdfw_ace/summary.json?.asset=asset-ds2715)
+Here I'll use a public mirror on a Berkeley-based server for a more cloud-native access pattern so we don't have to download the whole thing.  We also index this in a simple [stac catalog](https://browser.portolan-sdi.org/#/external/s3-west.nrp-nautilus.io/public-cdfw/catalog.json)
 
 
 ```{r}
